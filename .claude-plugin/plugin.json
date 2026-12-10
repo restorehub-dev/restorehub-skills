@@ -1,7 +1,7 @@
 {
   "name": "restorehub-skills",
   "version": "0.1.0",
-  "description": "Agent Skills for Restore Hub (Discord verification, server backups and member restore): REST API and SDK, signed webhooks, the Login with Discord widget, backups and restore, member pulls, CLI, MCP and Discord-gated access.",
+  "description": "Agent Skills for Restore Hub (Discord verification, server backups and member restore): Login with Restore Hub (OIDC), REST API and SDK, signed webhooks, the deprecated widget, backups and restore, member pulls, CLI, MCP and Discord-gated access.",
   "author": { "name": "Restore Hub", "url": "https://restorehub.net" },
   "homepage": "https://github.com/restorehub-dev/restorehub-skills",
   "repository": "https://github.com/restorehub-dev/restorehub-skills",

@@ -6,7 +6,7 @@
     {
       "name": "restorehub-skills",
       "source": "./",
-      "description": "Skills for driving Restore Hub via REST, SDK, CLI, MCP, the widget and webhooks.",
+      "description": "Skills for driving Restore Hub via OIDC login, REST, SDK, CLI, MCP and webhooks.",
       "version": "0.1.0",
       "category": "integrations"
     }

@@ -1,9 +1,16 @@
 ---
 name: restorehub-widget
-description: "Use when adding Restore Hub's Login with Discord widget to a website or app: widget.js / @restorehub/widget (init, open, destroy, verify, React button), configuring it via PUT /servers/{id}/widget, and checking the returned JWT server-side with POST /widget/verify-token or the JWKS. Trigger on \"RestoreHub.init\", \"@restorehub/widget\", \"widget.js\", \"verify-token\", \"login with Discord widget\"."
+description: "DEPRECATED: for new sign-in use login-with-restorehub (OIDC). Use only when maintaining or migrating an existing Restore Hub Login with Discord widget integration: widget.js / @restorehub/widget (init, open, destroy, verify, React button), configuring it via PUT /servers/{id}/widget, and checking the returned JWT server-side with POST /widget/verify-token or the JWKS. Trigger on \"RestoreHub.init\", \"@restorehub/widget\", \"widget.js\", \"verify-token\", \"login with Discord widget\"."
 ---
 
-# Restore Hub widget
+# Restore Hub widget (deprecated)
+
+> The widget is deprecated. New integrations use **Login with Restore Hub** (standard OIDC), see the
+> `login-with-restorehub` skill. To migrate: create an OAuth client (`rhc_...`) for the same server, replace
+> `RestoreHub.init/open` + `POST /widget/verify-token` with an OIDC login (Auth.js, Authlib, or the SDK `oauth`
+> helpers). `sub` in the id_token is the same Discord user id as the widget's `user.id`, so existing accounts
+> keep matching. Replace `POST /widget/membership` with `POST /api/v1/members/membership` (same body).
+> Don't add the widget to new projects.
 
 ## Front end
 
@@ -55,4 +62,4 @@ Ready-made configs: https://github.com/restorehub-dev/restorehub-recipes
 Other token endpoints: `POST /widget/access-token` (member's Discord tokens, only if the owner allows sharing),
 `POST /widget/refresh-token` (rotates; on `REFRESH_TOKEN_INVALID` call access-token again).
 
-Example app: https://github.com/restorehub-dev/restorehub-nextjs-quickstart
+OIDC example app (migration target): https://github.com/restorehub-dev/restorehub-nextjs-quickstart

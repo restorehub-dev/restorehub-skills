@@ -8,9 +8,10 @@ SKILL.md-aware agents) to work with [Restore Hub](https://restorehub.net).
 
 | Skill | Use it for |
 |---|---|
+| [login-with-restorehub](skills/login-with-restorehub/SKILL.md) | **Start here.** Login with Restore Hub (OIDC): Auth.js, Authlib, SDK helpers |
 | [restorehub-api](skills/restorehub-api/SKILL.md) | REST API and SDKs, scopes, errors, pagination, safety rules |
 | [restorehub-webhooks](skills/restorehub-webhooks/SKILL.md) | Signed webhooks, events, verification |
-| [restorehub-widget](skills/restorehub-widget/SKILL.md) | Login with Discord widget, verify-token, widget config |
+| [restorehub-widget](skills/restorehub-widget/SKILL.md) | **Deprecated.** Maintaining or migrating old widget integrations |
 | [restorehub-backups](skills/restorehub-backups/SKILL.md) | Backups, schedules, diff, restore |
 | [restorehub-member-pulls](skills/restorehub-member-pulls/SKILL.md) | Member pulls and cooldowns |
 | [restorehub-cli](skills/restorehub-cli/SKILL.md) | The `restorehub` CLI and shell scripting |
