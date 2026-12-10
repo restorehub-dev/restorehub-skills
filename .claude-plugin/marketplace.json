@@ -1,0 +1,14 @@
+{
+  "name": "restorehub",
+  "owner": { "name": "Restore Hub", "url": "https://restorehub.net" },
+  "metadata": { "description": "Official Restore Hub skills for Claude Code and other agents." },
+  "plugins": [
+    {
+      "name": "restorehub-skills",
+      "source": "./",
+      "description": "Skills for driving Restore Hub via REST, SDK, CLI, MCP, the widget and webhooks.",
+      "version": "0.1.0",
+      "category": "integrations"
+    }
+  ]
+}

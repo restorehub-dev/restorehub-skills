@@ -1,0 +1,7 @@
+{
+  "name": "restorehub-skills",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node scripts/validate.mjs" },
+  "license": "MIT"
+}
